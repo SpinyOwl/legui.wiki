@@ -1,3 +1,4 @@
+# The LEGUI wiki
 ## Getting Started
 ### Overview
 ### Setting up
