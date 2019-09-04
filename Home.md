@@ -1,3 +1,5 @@
+# Summary
+
 LEGUI is a Java Library that allows users to create user interfaces for games or other applications. 
 It utilizes [LWJGL 3](https://github.com/LWJGL/lwjgl3/) for OpenGL rendering. 
 Currently the configuration of the GUI could be defined directly from Java.
