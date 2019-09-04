@@ -3,7 +3,7 @@
 ***
 ### Getting Started
 * Overview
-* Setting up
+* [Setting up](https://github.com/SpinyOwl/legui/wiki/Setting-up)
 ### Guides
 * Configuration
 * Tutorial 
