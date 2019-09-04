@@ -65,7 +65,7 @@ For latest develop build you can use next repository:
 compile group: 'org.liquidengine', name: 'legui', version: "$legui_version";
   ```
 
-## All available library versions and artifacts you could find here:
-Develop builds: https://github.com/SpinyOwl/repo/tree/develop/org/liquidengine/legui
-Snapshot builds: https://github.com/SpinyOwl/repo/tree/snapshots/org/liquidengine/legui
-Release builds: https://github.com/SpinyOwl/repo/tree/releases/org/liquidengine/legui
+## All available library versions and artifacts you could find here: 
+Develop builds: https://github.com/SpinyOwl/repo/tree/develop/org/liquidengine/legui  
+Snapshot builds: https://github.com/SpinyOwl/repo/tree/snapshots/org/liquidengine/legui  
+Release builds: https://github.com/SpinyOwl/repo/tree/releases/org/liquidengine/legui  
